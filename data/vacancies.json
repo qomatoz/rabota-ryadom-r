@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T13:20:48.993565+00:00",
+  "updated_at": "2026-12-18T18:23:35.461933+00:00",
   "source": "Мульти-источниковый поиск",
   "cities": {
     "Кунгур": "любой график",
@@ -7,8 +7,8 @@
   },
   "source_counts": {
     "Avito": 9,
-    "SuperJob": 27,
-    "Telegram": 19
+    "SuperJob": 26,
+    "Telegram": 18
   },
   "errors": [
     "Кунгур/VK API: добавь VK_ACCESS_TOKEN в GitHub Secrets; публичный индекс ищется отдельно",
@@ -512,22 +512,6 @@
       "net_confirmed": false
     },
     {
-      "id": "sj-52147110",
-      "city": "Кунгур",
-      "title": "Администратор магазина (Мериново, Мериново, Ленская, 8Б)",
-      "company": "Пятёрочка",
-      "url": "https://kungur.superjob.ru/vakansii/administrator-magazina-52147110.html",
-      "published_at": "2026-12-17T14:10:00+00:00",
-      "salary_from": 53000,
-      "salary_to": 76000,
-      "schedule": "Полный рабочий день",
-      "description": "",
-      "source": "SuperJob",
-      "status": "review",
-      "no_paper_confirmed": false,
-      "net_confirmed": false
-    },
-    {
       "id": "sj-52328303",
       "city": "Пермь",
       "title": "Врач-проктолог",
@@ -582,22 +566,6 @@
       "company": "Telegram @kungur_rabotaz",
       "url": "https://t.me/kungur_rabotaz/9345",
       "published_at": "2026-12-17T04:02:19+00:00",
-      "salary_from": null,
-      "salary_to": null,
-      "schedule": "График уточнить",
-      "description": "Пекарь (Кунгур, Свободы, 149) Заработная плата по договоренности Обязанности: • Выпечка хлебобулочных изделий из полуфабрикатов (не требуется готовить с нуля, только допекать) по готовым программам на современном оборудовании. Требования: • Желание работать с хлебобулочными продуктами, остальному научим! Опыт работы не требуется, мы обучим всем необходимым навыкам. Контакты: +78006006565",
-      "source": "Telegram",
-      "status": "review",
-      "no_paper_confirmed": false,
-      "net_confirmed": false
-    },
-    {
-      "id": "tg-e1edc240c3f70ce16c",
-      "city": "Кунгур",
-      "title": "Пекарь (Кунгур, Свободы, 149) Заработная плата по договоренности Обязанности: • Выпечка хлебобулочны",
-      "company": "Telegram @kungur_rabotac",
-      "url": "https://t.me/kungur_rabotac/9222",
-      "published_at": "2026-12-16T15:00:20+00:00",
       "salary_from": null,
       "salary_to": null,
       "schedule": "График уточнить",
