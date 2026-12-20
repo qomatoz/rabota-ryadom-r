@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:51:35.722868+00:00",
+  "updated_at": "2026-12-20T17:42:50.176716+00:00",
   "source": "Мульти-источниковый поиск",
   "cities": {
     "Кунгур": "любой график",
@@ -14,6 +14,22 @@
     "Пермь/VK API: добавь VK_ACCESS_TOKEN в GitHub Secrets; публичный индекс ищется отдельно"
   ],
   "vacancies": [
+    {
+      "id": "sj-52147123",
+      "city": "Кунгур",
+      "title": "Пекарь (Мериново, Мериново, Ленская, 8Б)",
+      "company": "Пятёрочка",
+      "url": "https://kungur.superjob.ru/vakansii/pekar-52147123.html",
+      "published_at": "2026-12-20T13:05:00+00:00",
+      "salary_from": 42000,
+      "salary_to": 55000,
+      "schedule": "Неполный рабочий день",
+      "description": "",
+      "source": "SuperJob",
+      "status": "review",
+      "no_paper_confirmed": false,
+      "net_confirmed": false
+    },
     {
       "id": "sj-51891912",
       "city": "Кунгур",
@@ -248,22 +264,6 @@
       "salary_from": 41000,
       "salary_to": 55000,
       "schedule": "Полный рабочий день",
-      "description": "",
-      "source": "SuperJob",
-      "status": "review",
-      "no_paper_confirmed": false,
-      "net_confirmed": false
-    },
-    {
-      "id": "sj-52147123",
-      "city": "Кунгур",
-      "title": "Пекарь (Мериново, Мериново, Ленская, 8Б)",
-      "company": "Пятёрочка",
-      "url": "https://kungur.superjob.ru/vakansii/pekar-52147123.html",
-      "published_at": "2026-12-19T13:05:00+00:00",
-      "salary_from": 42000,
-      "salary_to": 55000,
-      "schedule": "Неполный рабочий день",
       "description": "",
       "source": "SuperJob",
       "status": "review",
