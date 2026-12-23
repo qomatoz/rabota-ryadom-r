@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:49:35.395154+00:00",
+  "updated_at": "2026-12-23T01:17:55.676613+00:00",
   "source": "Мульти-источниковый поиск",
   "cities": {
     "Кунгур": "любой график",
@@ -14,6 +14,22 @@
     "Пермь/VK API: добавь VK_ACCESS_TOKEN в GitHub Secrets; публичный индекс ищется отдельно"
   ],
   "vacancies": [
+    {
+      "id": "sj-48953569",
+      "city": "Кунгур",
+      "title": "Продавец-кассир",
+      "company": "Пятёрочка",
+      "url": "https://kungur.superjob.ru/vakansii/prodavec-kassir-48953569.html",
+      "published_at": "2026-12-22T21:35:00+00:00",
+      "salary_from": 35000,
+      "salary_to": 47500,
+      "schedule": "Полный рабочий день",
+      "description": "",
+      "source": "SuperJob",
+      "status": "review",
+      "no_paper_confirmed": false,
+      "net_confirmed": false
+    },
     {
       "id": "sj-52298741",
       "city": "Кунгур",
@@ -263,22 +279,6 @@
       "published_at": "2026-12-22T02:21:00+00:00",
       "salary_from": null,
       "salary_to": null,
-      "schedule": "Полный рабочий день",
-      "description": "",
-      "source": "SuperJob",
-      "status": "review",
-      "no_paper_confirmed": false,
-      "net_confirmed": false
-    },
-    {
-      "id": "sj-48953569",
-      "city": "Кунгур",
-      "title": "Продавец-кассир",
-      "company": "Пятёрочка",
-      "url": "https://kungur.superjob.ru/vakansii/prodavec-kassir-48953569.html",
-      "published_at": "2026-12-21T21:35:00+00:00",
-      "salary_from": 35000,
-      "salary_to": 47500,
       "schedule": "Полный рабочий день",
       "description": "",
       "source": "SuperJob",
