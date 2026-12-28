@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:09:04.366429+00:00",
+  "updated_at": "2026-12-28T02:22:33.570267+00:00",
   "source": "Мульти-источниковый поиск",
   "cities": {
     "Кунгур": "любой график",
@@ -123,6 +123,22 @@
       "schedule": "График уточнить",
       "description": "Discover and explore locations on Instagram, find inspiration, and connect with the world through photos and videos.",
       "source": "Avito",
+      "status": "review",
+      "no_paper_confirmed": false,
+      "net_confirmed": false
+    },
+    {
+      "id": "sj-52325717",
+      "city": "Кунгур",
+      "title": "Директор магазина",
+      "company": "Пятёрочка",
+      "url": "https://kungur.superjob.ru/vakansii/direktor-magazina-52325717.html",
+      "published_at": "2026-12-28T02:21:00+00:00",
+      "salary_from": null,
+      "salary_to": null,
+      "schedule": "Полный рабочий день",
+      "description": "",
+      "source": "SuperJob",
       "status": "review",
       "no_paper_confirmed": false,
       "net_confirmed": false
@@ -361,22 +377,6 @@
       "salary_from": 41000,
       "salary_to": 55000,
       "schedule": "Неполный рабочий день",
-      "description": "",
-      "source": "SuperJob",
-      "status": "review",
-      "no_paper_confirmed": false,
-      "net_confirmed": false
-    },
-    {
-      "id": "sj-52325717",
-      "city": "Кунгур",
-      "title": "Директор магазина",
-      "company": "Пятёрочка",
-      "url": "https://kungur.superjob.ru/vakansii/direktor-magazina-52325717.html",
-      "published_at": "2026-12-27T02:21:00+00:00",
-      "salary_from": null,
-      "salary_to": null,
-      "schedule": "Полный рабочий день",
       "description": "",
       "source": "SuperJob",
       "status": "review",
