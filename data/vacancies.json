@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:40:31.070271+00:00",
+  "updated_at": "2027-01-01T18:09:02.723496+00:00",
   "source": "Мульти-источниковый поиск",
   "cities": {
     "Кунгур": "любой график",
@@ -7,13 +7,29 @@
   },
   "source_counts": {
     "SuperJob": 16,
-    "Telegram": 17
+    "Telegram": 15
   },
   "errors": [
     "Кунгур/VK API: добавь VK_ACCESS_TOKEN в GitHub Secrets; публичный индекс ищется отдельно",
     "Пермь/VK API: добавь VK_ACCESS_TOKEN в GitHub Secrets; публичный индекс ищется отдельно"
   ],
   "vacancies": [
+    {
+      "id": "sj-52147123",
+      "city": "Кунгур",
+      "title": "Пекарь",
+      "company": "Пятёрочка",
+      "url": "https://kungur.superjob.ru/vakansii/pekar-52147123.html",
+      "published_at": "2027-01-01T13:05:00+00:00",
+      "salary_from": 42000,
+      "salary_to": 55000,
+      "schedule": "Полный рабочий день",
+      "description": "",
+      "source": "SuperJob",
+      "status": "review",
+      "no_paper_confirmed": false,
+      "net_confirmed": false
+    },
     {
       "id": "sj-52333610",
       "city": "Кунгур",
@@ -143,22 +159,6 @@
       "net_confirmed": false
     },
     {
-      "id": "sj-52147123",
-      "city": "Кунгур",
-      "title": "Пекарь",
-      "company": "Пятёрочка",
-      "url": "https://kungur.superjob.ru/vakansii/pekar-52147123.html",
-      "published_at": "2026-12-31T13:05:00+00:00",
-      "salary_from": 42000,
-      "salary_to": 55000,
-      "schedule": "Полный рабочий день",
-      "description": "",
-      "source": "SuperJob",
-      "status": "review",
-      "no_paper_confirmed": false,
-      "net_confirmed": false
-    },
-    {
       "id": "sj-52328303",
       "city": "Пермь",
       "title": "Врач-проктолог",
@@ -170,38 +170,6 @@
       "schedule": "Полный рабочий день",
       "description": "",
       "source": "SuperJob",
-      "status": "review",
-      "no_paper_confirmed": false,
-      "net_confirmed": false
-    },
-    {
-      "id": "tg-a2707b1bc6ea1b989d",
-      "city": "Кунгур",
-      "title": "Продавец-кассир (Кунгур, Газеты Искра, 19) Зарплата по договоренности. Обязанности: • Работа за касс",
-      "company": "Telegram @kungur_rabotac",
-      "url": "https://t.me/kungur_rabotac/9366",
-      "published_at": "2026-12-30T15:53:23+00:00",
-      "salary_from": null,
-      "salary_to": null,
-      "schedule": "График уточнить",
-      "description": "Продавец-кассир (Кунгур, Газеты Искра, 19) Зарплата по договоренности. Обязанности: • Работа за кассой и в торговом зале • Консультация покупателей • Выкладка и отслеживание сроков годности товаров Требования: • Желание работать с покупателями • Для иностранных специалистов обязательно наличие патента в случаях прямо предусмотренных действующим законодательством Контакты: +78006006565",
-      "source": "Telegram",
-      "status": "review",
-      "no_paper_confirmed": false,
-      "net_confirmed": false
-    },
-    {
-      "id": "tg-f9bf28fc7bca268144",
-      "city": "Кунгур",
-      "title": "Продавец-кассир (Кунгур, Газеты Искра, 19) Зарплата по договоренности. Обязанности: • Работа за касс",
-      "company": "Telegram @kungur_rabotaz",
-      "url": "https://t.me/kungur_rabotaz/9486",
-      "published_at": "2026-12-30T13:13:09+00:00",
-      "salary_from": null,
-      "salary_to": null,
-      "schedule": "График уточнить",
-      "description": "Продавец-кассир (Кунгур, Газеты Искра, 19) Зарплата по договоренности. Обязанности: • Работа за кассой и в торговом зале • Консультация покупателей • Выкладка и отслеживание сроков годности товаров Требования: • Желание работать с покупателями • Для иностранных специалистов обязательно наличие патента в случаях прямо предусмотренных действующим законодательством Контакты: +78006006565",
-      "source": "Telegram",
       "status": "review",
       "no_paper_confirmed": false,
       "net_confirmed": false
